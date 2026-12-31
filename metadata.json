@@ -1,0 +1,6 @@
+{
+  "name": "Buscador MX",
+  "description": "Buscador móvil rápido y navegador integrado para explorar google.com.mx con accesos directos, búsqueda por voz, marcadores e historial local.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

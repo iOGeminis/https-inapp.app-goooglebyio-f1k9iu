@@ -1,0 +1,90 @@
+<resources>
+    <string name="app_name">Buscador MX</string>
+    <string name="app_tagline">Búsqueda rápida para México</string>
+
+    <!-- Navegación -->
+    <string name="nav_search">Buscar</string>
+    <string name="nav_browse">Navegar</string>
+    <string name="nav_saved">Guardados</string>
+
+    <!-- Inicio -->
+    <string name="home_badge">google.com.mx</string>
+    <string name="home_title">¿Qué buscas hoy?</string>
+    <string name="home_subtitle">Explora la web, imágenes, noticias y mapas en un navegador ligero.</string>
+    <string name="search_placeholder">Buscar en la web o escribir URL…</string>
+    <string name="search_action">Buscar</string>
+    <string name="open_google_mx">Abrir google.com.mx</string>
+    <string name="open_google_mx_desc">Ir directamente a la página principal</string>
+    <string name="section_shortcuts">Accesos rápidos</string>
+    <string name="section_recent">Búsquedas recientes</string>
+    <string name="action_clear_all">Limpiar todo</string>
+    <string name="action_cancel">Cancelar</string>
+    <string name="recent_empty_title">Tu historial está limpio</string>
+    <string name="recent_empty_subtitle">Aquí aparecerán tus búsquedas más recientes para repetirlas con un toque.</string>
+
+    <!-- Modos de búsqueda -->
+    <string name="mode_all">Todo</string>
+    <string name="mode_images">Imágenes</string>
+    <string name="mode_news">Noticias</string>
+    <string name="mode_videos">Videos</string>
+    <string name="mode_maps">Mapas</string>
+    <string name="mode_shopping">Compras</string>
+
+    <!-- Accesos rápidos -->
+    <string name="shortcut_google_mx">Google MX</string>
+    <string name="shortcut_news">Noticias</string>
+    <string name="shortcut_translate">Traductor</string>
+    <string name="shortcut_maps">Mapas</string>
+    <string name="shortcut_weather">Clima</string>
+    <string name="shortcut_wiki">Wikipedia</string>
+
+    <!-- Navegador -->
+    <string name="browser_url_placeholder">Buscar o escribir dirección…</string>
+    <string name="browser_ssl_error_title">Conexión no segura</string>
+    <string name="browser_ssl_error_message">Se bloqueó el sitio porque su certificado de seguridad no es válido.</string>
+    <string name="browser_load_error_title">No se pudo cargar la página</string>
+    <string name="browser_load_error_message">Revisa tu conexión a internet e intenta de nuevo.</string>
+    <string name="browser_renderer_error_title">El navegador se detuvo</string>
+    <string name="browser_renderer_error_message">La vista web encontró un problema inesperado. Puedes reiniciar el navegador de forma segura.</string>
+    <string name="browser_renderer_recover">Reiniciar navegador</string>
+    <string name="browser_retry">Reintentar</string>
+    <string name="browser_share_title">Compartir enlace</string>
+    <string name="browser_external_error">No se encontró una app para abrir este enlace.</string>
+    <string name="browser_voice_error">La búsqueda por voz no está disponible en este dispositivo.</string>
+    <string name="browser_bookmark_added">Guardado en marcadores</string>
+    <string name="browser_bookmark_removed">Eliminado de marcadores</string>
+    <string name="browser_history_cleared">Historial eliminado</string>
+
+    <!-- Guardados -->
+    <string name="saved_title">Guardados</string>
+    <string name="saved_tab_bookmarks">Marcadores</string>
+    <string name="saved_tab_history">Historial</string>
+    <string name="saved_filter_placeholder">Filtrar marcadores o historial…</string>
+    <string name="bookmarks_empty_title">Sin marcadores guardados</string>
+    <string name="bookmarks_empty_subtitle">Toca el ícono de estrella mientras navegas para guardar tus páginas favoritas.</string>
+    <string name="history_empty_title">Sin búsquedas en el historial</string>
+    <string name="history_empty_subtitle">Cada búsqueda y página que visites aparecerá aquí de forma privada en tu dispositivo.</string>
+    <string name="saved_local_note">Guardado localmente en este dispositivo</string>
+
+    <!-- Descripciones de accesibilidad -->
+    <string name="cd_voice_search">Búsqueda por voz</string>
+    <string name="cd_clear_search">Limpiar texto</string>
+    <string name="cd_submit_search">Ejecutar búsqueda</string>
+    <string name="cd_back_home">Volver a Buscar</string>
+    <string name="cd_nav_back">Página anterior</string>
+    <string name="cd_nav_forward">Página siguiente</string>
+    <string name="cd_nav_home">Ir a google.com.mx</string>
+    <string name="cd_nav_reload">Recargar página</string>
+    <string name="cd_nav_stop">Detener carga</string>
+    <string name="cd_nav_share">Compartir página</string>
+    <string name="cd_nav_external">Abrir en navegador externo</string>
+    <string name="cd_toggle_bookmark">Guardar marcador</string>
+    <string name="cd_delete_item">Eliminar elemento</string>
+    <string name="cd_hero_banner">Ilustración decorativa de búsqueda</string>
+    <string name="cd_secure_site">Conexión cifrada HTTPS</string>
+    <string name="cd_unsecure_site">Conexión sin cifrar</string>
+    <string name="cd_close_url_edit">Cancelar edición</string>
+
+    <!-- Descargo -->
+    <string name="disclaimer_footer">Aplicación independiente que abre el portal web google.com.mx dentro de un navegador móvil integrado.</string>
+</resources>
